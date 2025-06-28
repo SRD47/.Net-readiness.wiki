@@ -1,3 +1,6 @@
-* Loki - Low Level (Collects Logs)
-* Prometheus - Middle level (Visualizes metrics, and app health)
-* Grafana - Upper level  (Data Visualization and Dashboard)
+PLG stack
+P denotes prometheus which scrapes metrices from the application
+L-denotes Loki which collects logs from the application
+G-denotes Grafana which is used to visualize the metrices and logs
+We use Serilog library to use the PLG stack in the app
+We can query the logs and also the metrices in the Grafana server using visualization dashboard
